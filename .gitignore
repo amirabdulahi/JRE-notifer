@@ -2,23 +2,19 @@
 .DS_Store
 .vscode/
 
-# Python
-__pycache__/
-*.pyc
-
 # Virtual environments
 .venv/
 venv/
 
-# Environment / secrets
+# Environment variabels
 .env
 keys.env
 
 # Build artifacts
 lambda.zip
 
-# AWS / local config
+# AWS 
 .aws/
 
-# Lambda layers / dependencies
+# Lambda layers 
 layer/
