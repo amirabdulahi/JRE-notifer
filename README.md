@@ -9,11 +9,11 @@ with learning APIs and basic state handling in AWS.
 ---
 ## Overview
 
-The application periodically checks the Spotify Web API for the latest episodes of the podcast.  
-If a new episode is detected, a notification is sent to a Discord channel.  
-To avoid duplicate notifications, the latest processed episode is stored in DynamoDB.
+The application periodically checks the Spotify Web API for the latest episodes of the podcast. If a new episode is detected, a notification is sent to a Discord channel. To avoid duplicate notifications, the latest processed episode is stored in DynamoDB.
+
 ---
 ## Technologies
+
 - AWS Lambda
 - EventBridge Scheduler
 - DynamoDB
@@ -37,6 +37,8 @@ To avoid duplicate notifications, the latest processed episode is stored in Dyna
 6. If not, the function exits without action
    
 ---
+## Database
+
 - Table: JREState
 - Partition key: show_id
 - Stored value: latest_episode_id
