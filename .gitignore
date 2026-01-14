@@ -1,5 +1,24 @@
-.env
-keys.env
-latest_episode.txt
+# OS / editor
+.DS_Store
+.vscode/
+
+# Python
 __pycache__/
 *.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment / secrets
+.env
+keys.env
+
+# Build artifacts
+lambda.zip
+
+# AWS / local config
+.aws/
+
+# Lambda layers / dependencies
+layer/
