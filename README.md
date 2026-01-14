@@ -1,15 +1,12 @@
 # Spotify Podcast Notifier
 
-A small serverless service that checks Joe Rogan's podcast for new episodes
-and sends a notification to Discord when a new episode is released.
+A serverless AWS Lambda service that monitors a Spotify podcast and sends a
+Discord notification when a new episode is released.
 
-The project started as a small personal experiment, combining an interest in the podcast
-with learning APIs and basic state handling in AWS.
-
----
 ## Overview
-
-The application periodically checks the Spotify Web API for the latest episodes of the podcast. If a new episode is detected, a notification is sent to a Discord channel. To avoid duplicate notifications, the latest processed episode is stored in DynamoDB.
+The function periodically checks the Spotify Web API for the latest podcast
+episode. If a new episode is detected, a notification is sent to Discord.
+DynamoDB is used to store state and prevent duplicate notifications.
 
 ---
 ## Technologies
